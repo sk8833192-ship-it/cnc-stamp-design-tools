@@ -1,0 +1,40 @@
+{
+  "source": "https://veltandforge.com/tools/arbor-press-leather-stamp-calculator",
+  "raw_specs": {
+    "light": {
+      "psi": 900,
+      "oz": "3–5 oz",
+      "mm": "1.2–2.0 mm",
+      "label": "3–5 oz veg-tan (wallets, watch straps)",
+      "vegTan": true
+    },
+    "medium": {
+      "psi": 1150,
+      "oz": "6–8 oz",
+      "mm": "2.4–3.2 mm",
+      "label": "6–8 oz veg-tan (belts, bags)",
+      "vegTan": true
+    },
+    "heavy": {
+      "psi": 1400,
+      "oz": "8–10 oz",
+      "mm": "3.2–4.0 mm",
+      "label": "8–10 oz heavy veg-tan (sheaths, holsters)",
+      "vegTan": true
+    },
+    "saddle": {
+      "psi": 1650,
+      "oz": "10–12 oz",
+      "mm": "4.0–4.8 mm",
+      "label": "10–12 oz saddle skirting",
+      "vegTan": true
+    },
+    "chrome": {
+      "psi": 650,
+      "oz": "4–8 oz",
+      "mm": "1.6–3.2 mm",
+      "label": "Chrome-tan / bridle / oil-tan (heat required)",
+      "vegTan": false
+    }
+  }
+}

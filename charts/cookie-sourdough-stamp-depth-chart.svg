@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 652" width="1200" height="652" role="img" aria-label="Cookie, Sourdough &amp; Fondant Stamp Depth &amp; Anti-Stick Chart">
+<defs>
+  <style>
+    .bg { fill: #FAF8F4; }
+    .frame { fill: #FFFFFF; stroke: #D8D1C4; stroke-width: 1.5; }
+    .top-bar { fill: #1C1B19; }
+    .accent-rule { fill: #9A7438; }
+    .eyebrow { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.6px; fill: #B49157; }
+    .title { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 700; fill: #FAF8F4; }
+    .subtitle { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; fill: #D9D2C5; }
+    .th-bg { fill: #262320; }
+    .th-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; fill: #FAF8F4; }
+    .row-even { fill: #FFFFFF; }
+    .row-odd { fill: #F6F2EA; }
+    .row-line { stroke: #E2DBD0; stroke-width: 1; }
+    .td-strong { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1C1B19; }
+    .td-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #3A3631; }
+    .td-brass { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #785522; }
+    .td-pass { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245341; }
+    .hl-card { fill: #F5EFE3; stroke: #D2C3A8; stroke-width: 1.2; }
+    .hl-k { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.9px; fill: #785522; }
+    .hl-v { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #1C1B19; }
+    .foot-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #5E574E; }
+    .foot-brand { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #785522; }
+  </style>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="652"/>
+<rect class="top-bar" x="0" y="0" width="1200" height="136"/>
+<rect class="accent-rule" x="0" y="132" width="1200" height="4"/>
+<text class="eyebrow" x="44" y="38">VELT &amp; FORGE · ARTISAN BAKERY &amp; PATISSERIE QUICK-REFERENCE</text>
+<text class="title" x="44" y="78">Cookie, Sourdough &amp; Fondant Stamp Depth &amp; Anti-Stick Chart</text>
+<text class="subtitle" x="44" y="110">Safe CNC engraving depth (&gt;=2.8 mm), 304 steel vs. H65 brass choice, and kitchen release protocol.</text>
+<rect class="frame" x="44" y="154" width="1112" height="326" rx="4"/>
+<rect class="th-bg" x="44" y="154" width="1112" height="46" rx="4"/>
+<rect class="th-bg" x="44" y="194" width="1112" height="6"/>
+<text class="th-txt" x="58" y="182">Dough / Pastry Type</text>
+<text class="th-txt" x="298" y="182">Safe CNC Depth</text>
+<text class="th-txt" x="473" y="182">Recommended Alloy</text>
+<text class="th-txt" x="683" y="182">Min Font / Stroke</text>
+<text class="th-txt" x="870" y="182">Anti-Stick Release Protocol</text>
+<rect class="row-even" x="45" y="200" width="1110" height="56"/>
+<text class="td-strong" x="58" y="224">Butter Shortbread &amp;</text>
+<text class="td-txt" x="58" y="244">No-Spread Sugar Cookie</text>
+<text class="td-brass" x="298" y="224">2.8–3.2 mm deep</text>
+<text class="td-txt" x="298" y="244">(12–15° draft walls)</text>
+<text class="td-txt" x="473" y="224">304 Steel ($84–$124)</text>
+<text class="td-txt" x="473" y="244">or H65 Brass ($69+)</text>
+<text class="td-txt" x="683" y="224">Cap &gt;=3.0 mm (12 pt)</text>
+<text class="td-txt" x="683" y="244">Stroke &gt;=0.65 mm</text>
+<text class="td-pass" x="870" y="224">Roll 7–9 mm thick; chill dough 25 min</text>
+<text class="td-txt" x="870" y="244">(4 °C); dust flour/cocoa; bake cold</text>
+<rect class="row-odd" x="45" y="256" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="256" x2="1156" y2="256"/>
+<text class="td-strong" x="58" y="280">Artisan Sourdough Boule</text>
+<text class="td-txt" x="58" y="300">&amp; Crust Branding</text>
+<text class="td-brass" x="298" y="280">2.8–3.0 mm deep</text>
+<text class="td-txt" x="298" y="300">(steam-vent bevels)</text>
+<text class="td-txt" x="473" y="280">304 Steel RECOMMENDED</text>
+<text class="td-txt" x="473" y="300">+$0 curved gas rod</text>
+<text class="td-txt" x="683" y="280">Cap &gt;=3.2 mm (13 pt)</text>
+<text class="td-txt" x="683" y="300">Stroke &gt;=0.70 mm</text>
+<text class="td-pass" x="870" y="280">Post-bake brand at 220–260 °C (1–2s)</text>
+<text class="td-txt" x="870" y="300">after oiled-foil tap; zero burnt ear</text>
+<rect class="row-even" x="45" y="312" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="312" x2="1156" y2="312"/>
+<text class="td-strong" x="58" y="336">Rolled Fondant, Gum</text>
+<text class="td-txt" x="58" y="356">Paste &amp; Chocolate Coins</text>
+<text class="td-brass" x="298" y="336">2.0–2.8 mm deep</text>
+<text class="td-txt" x="298" y="356">(10–12° crisp bevel)</text>
+<text class="td-txt" x="473" y="336">H65 Brass (fast chill)</text>
+<text class="td-txt" x="473" y="356">or 304 (dishwasher)</text>
+<text class="td-txt" x="683" y="336">Cap &gt;=2.2 mm (9 pt)</text>
+<text class="td-txt" x="683" y="356">Stroke &gt;=0.50 mm</text>
+<text class="td-pass" x="870" y="336">Dust cornstarch on 3–5 mm fondant;</text>
+<text class="td-txt" x="870" y="356">for chocolate chill dry head 15 min</text>
+<rect class="row-odd" x="45" y="368" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="368" x2="1156" y2="368"/>
+<text class="td-strong" x="58" y="392">Basque Cheesecake &amp;</text>
+<text class="td-txt" x="58" y="412">Japanese Castella Cake</text>
+<text class="td-brass" x="298" y="392">2.8–3.0 mm deep</text>
+<text class="td-txt" x="298" y="412">(clean crumb lift)</text>
+<text class="td-txt" x="473" y="392">304 Steel RECOMMENDED</text>
+<text class="td-txt" x="473" y="412">(dishwasher-safe)</text>
+<text class="td-txt" x="683" y="392">Cap &gt;=3.2 mm (13 pt)</text>
+<text class="td-txt" x="683" y="412">Stroke &gt;=0.70 mm</text>
+<text class="td-pass" x="870" y="392">Low heat 175–210 °C (350–410 °F);</text>
+<text class="td-txt" x="870" y="412">dab neutral oil foil; 1–1.5s kiss</text>
+<rect class="row-even" x="45" y="424" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="424" x2="1156" y2="424"/>
+<text class="td-strong" x="58" y="448">Brioche Burger Buns &amp;</text>
+<text class="td-txt" x="58" y="468">Egg-Washed Pastries</text>
+<text class="td-brass" x="298" y="448">2.8–3.0 mm deep</text>
+<text class="td-txt" x="298" y="468">(38/50 mm dome fit)</text>
+<text class="td-txt" x="473" y="448">304 Steel ($84/$104)</text>
+<text class="td-txt" x="473" y="468">food-only M8 head</text>
+<text class="td-txt" x="683" y="448">Cap &gt;=3.0 mm (12 pt)</text>
+<text class="td-txt" x="683" y="468">Stroke &gt;=0.65 mm</text>
+<text class="td-pass" x="870" y="448">190–230 °C (375–445 °F); oiled-foil</text>
+<text class="td-txt" x="870" y="468">tap every 10–15 buns stops glaze pull</text>
+<rect class="hl-card" x="44" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="60" y="530">WHY &gt;=2.8 MM MATTERS</text>
+<text class="hl-v" x="60" y="554">Shallow 1–1.5 mm acrylic/laser stamps trap</text>
+<text class="hl-v" x="60" y="574">dough and vanish after oven-spring rise.</text>
+<rect class="hl-card" x="420" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="436" y="530">304 STEEL VS. H65 BRASS</text>
+<text class="hl-v" x="436" y="554">Pick 304 steel (+$15) for commercial washdowns</text>
+<text class="hl-v" x="436" y="574">&amp; hot sourdough; H65 brass for fast chocolate chill.</text>
+<rect class="hl-card" x="796" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="812" y="530">$0 HOME GAS-STOVE SWAP</text>
+<text class="hl-v" x="812" y="554">Need to heat a bread stamp on a home stove?</text>
+<text class="hl-v" x="812" y="574">Request our curved M8 handle at $0 extra.</text>
+<line class="row-line" x1="44" y1="604" x2="1156" y2="604"/>
+<text class="foot-txt" x="44" y="628">Free to embed with credit link · 304 stainless steel &amp; CTB-tested Lead-Free H65 brass.</text>
+<text class="foot-brand" x="1156" y="628" text-anchor="end">veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator</text>
+</svg>

@@ -1,0 +1,6 @@
+id,leather_type,thickness_oz,thickness_mm,required_psi,cold_press_veg_tan,recommended_min_relief_mm,calculator_url
+light,"3-5 oz veg-tan (wallets, watch straps)",3-5 oz,1.2-2.0 mm,900,true,2.8,https://veltandforge.com/tools/arbor-press-leather-stamp-calculator
+medium,"6-8 oz veg-tan (belts, bags)",6-8 oz,2.4-3.2 mm,1150,true,2.8,https://veltandforge.com/tools/arbor-press-leather-stamp-calculator
+heavy,"8-10 oz heavy veg-tan (sheaths, holsters)",8-10 oz,3.2-4.0 mm,1400,true,2.8,https://veltandforge.com/tools/arbor-press-leather-stamp-calculator
+saddle,"10-12 oz saddle skirting",10-12 oz,4.0-4.8 mm,1650,true,2.8,https://veltandforge.com/tools/arbor-press-leather-stamp-calculator
+chrome,"Chrome-tan / bridle / oil-tan (heat 110-140 C required)",4-8 oz,1.6-3.2 mm,650,false,2.8,https://veltandforge.com/tools/arbor-press-leather-stamp-calculator

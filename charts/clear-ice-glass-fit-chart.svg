@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 652" width="1200" height="652" role="img" aria-label="Clear Ice Cube, Rocks Glass &amp; Brass Stamp Size Chart">
+<defs>
+  <style>
+    .bg { fill: #FAF8F4; }
+    .frame { fill: #FFFFFF; stroke: #D8D1C4; stroke-width: 1.5; }
+    .top-bar { fill: #1C1B19; }
+    .accent-rule { fill: #9A7438; }
+    .eyebrow { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.6px; fill: #B49157; }
+    .title { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 700; fill: #FAF8F4; }
+    .subtitle { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; fill: #D9D2C5; }
+    .th-bg { fill: #262320; }
+    .th-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; fill: #FAF8F4; }
+    .row-even { fill: #FFFFFF; }
+    .row-odd { fill: #F6F2EA; }
+    .row-line { stroke: #E2DBD0; stroke-width: 1; }
+    .td-strong { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1C1B19; }
+    .td-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #3A3631; }
+    .td-brass { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #785522; }
+    .td-pass { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245341; }
+    .hl-card { fill: #F5EFE3; stroke: #D2C3A8; stroke-width: 1.2; }
+    .hl-k { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.9px; fill: #785522; }
+    .hl-v { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #1C1B19; }
+    .foot-txt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #5E574E; }
+    .foot-brand { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #785522; }
+  </style>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="652"/>
+<rect class="top-bar" x="0" y="0" width="1200" height="136"/>
+<rect class="accent-rule" x="0" y="132" width="1200" height="4"/>
+<text class="eyebrow" x="44" y="38">VELT &amp; FORGE · COCKTAIL BAR &amp; HOME MIXOLOGY QUICK-REFERENCE</text>
+<text class="title" x="44" y="78">Clear Ice Cube, Rocks Glass &amp; Brass Stamp Size Chart</text>
+<text class="subtitle" x="44" y="110">Diagonal clearance (8 mm total = 4 mm per wall) + 4 mm flat-ice margin around complete metal head.</text>
+<rect class="frame" x="44" y="154" width="1112" height="326" rx="4"/>
+<rect class="th-bg" x="44" y="154" width="1112" height="46" rx="4"/>
+<rect class="th-bg" x="44" y="194" width="1112" height="6"/>
+<text class="th-txt" x="58" y="182">Glassware Style &amp; Inner Ø</text>
+<text class="th-txt" x="330" y="182">Max Square Cube</text>
+<text class="th-txt" x="520" y="182">Safe Stamp Head</text>
+<text class="th-txt" x="730" y="182">Safe Artwork Span</text>
+<text class="th-txt" x="920" y="182">Dwell &amp; Direct Price</text>
+<rect class="row-even" x="45" y="200" width="1110" height="56"/>
+<text class="td-strong" x="58" y="224">Single Rocks / Lowball</text>
+<text class="td-txt" x="58" y="244">72 mm (2.85&quot;) inner Ø</text>
+<text class="td-brass" x="330" y="224">45.2 × 45.2 mm</text>
+<text class="td-txt" x="330" y="244">(63.9 mm diagonal)</text>
+<text class="td-txt" x="520" y="224">Below 38 mm margin</text>
+<text class="td-txt" x="520" y="244">(use wider tumbler)</text>
+<text class="td-txt" x="730" y="224">Under 30 mm</text>
+<text class="td-txt" x="730" y="244">(custom compact cut)</text>
+<text class="td-pass" x="920" y="224">Needs &gt;=46.1 mm flat face</text>
+<text class="td-txt" x="920" y="244">for 38 mm head</text>
+<rect class="row-odd" x="45" y="256" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="256" x2="1156" y2="256"/>
+<text class="td-strong" x="58" y="280">Double Old Fashioned</text>
+<text class="td-txt" x="58" y="300">82 mm (3.25&quot;) inner Ø</text>
+<text class="td-brass" x="330" y="280">52.3 × 52.3 mm</text>
+<text class="td-txt" x="330" y="300">(74.0 mm diagonal)</text>
+<text class="td-txt" x="520" y="280">1.5&quot; / 38.1 mm Head</text>
+<text class="td-txt" x="520" y="300">(7.1 mm ice margin)</text>
+<text class="td-txt" x="730" y="280">30.1 mm art zone</text>
+<text class="td-txt" x="730" y="300">(min stroke &gt;=0.50 mm)</text>
+<text class="td-pass" x="920" y="280">2–3s H65 Brass ($69)</text>
+<text class="td-txt" x="920" y="300">4–5s 304 Steel ($84)</text>
+<rect class="row-even" x="45" y="312" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="312" x2="1156" y2="312"/>
+<text class="td-strong" x="58" y="336">Oversized Rocks Tumbler</text>
+<text class="td-txt" x="58" y="356">92 mm (3.60&quot;) inner Ø</text>
+<text class="td-brass" x="330" y="336">59.3 × 59.3 mm</text>
+<text class="td-txt" x="330" y="356">(83.9 mm diagonal)</text>
+<text class="td-txt" x="520" y="336">2.0&quot; / 50.8 mm Head</text>
+<text class="td-txt" x="520" y="356">(4.2 mm ice margin)</text>
+<text class="td-txt" x="730" y="336">42.8 mm art zone</text>
+<text class="td-txt" x="730" y="356">(flagship bar crest)</text>
+<text class="td-pass" x="920" y="336">2–3s H65 Brass ($89)</text>
+<text class="td-txt" x="920" y="356">4–5s 304 Steel ($104)</text>
+<rect class="row-odd" x="45" y="368" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="368" x2="1156" y2="368"/>
+<text class="td-strong" x="58" y="392">Large Crystal Tumbler</text>
+<text class="td-txt" x="58" y="412">110 mm (4.33&quot;) inner Ø</text>
+<text class="td-brass" x="330" y="392">72.1 × 72.1 mm</text>
+<text class="td-txt" x="330" y="412">(102.0 mm diagonal)</text>
+<text class="td-txt" x="520" y="392">2.5&quot; / 63.5 mm Head</text>
+<text class="td-txt" x="520" y="412">(4.3 mm ice margin)</text>
+<text class="td-txt" x="730" y="392">55.5 mm art zone</text>
+<text class="td-txt" x="730" y="412">(detailed crests)</text>
+<text class="td-pass" x="920" y="392">2–3s H65 Brass ($109)</text>
+<text class="td-txt" x="920" y="412">4–5s 304 Steel ($124)</text>
+<rect class="row-even" x="45" y="424" width="1110" height="56"/>
+<line class="row-line" x1="44" y1="424" x2="1156" y2="424"/>
+<text class="td-strong" x="58" y="448">High-Volume Bar Plate</text>
+<text class="td-txt" x="58" y="468">80 / 100 mm Flat Block</text>
+<text class="td-brass" x="330" y="448">Any 2&quot;+ flat clear</text>
+<text class="td-txt" x="330" y="468">cube face</text>
+<text class="td-txt" x="520" y="448">80×80 / 100×100 mm</text>
+<text class="td-txt" x="520" y="468">Gravity Ice Plate</text>
+<text class="td-txt" x="730" y="448">Multi-cube drop</text>
+<text class="td-txt" x="730" y="468">(zero handle flip)</text>
+<text class="td-pass" x="920" y="448">1–2s Gravity Press</text>
+<text class="td-txt" x="920" y="468">$189 (80mm) / $249 (100mm)</text>
+<rect class="hl-card" x="44" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="60" y="530">TEMPER BEFORE STAMPING</text>
+<text class="hl-v" x="60" y="554">Rest clear ice 3–5 min out of the freezer</text>
+<text class="hl-v" x="60" y="574">until frost turns glossy; prevents hairline cracks.</text>
+<rect class="hl-card" x="420" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="436" y="530">ZERO FLAME NEEDED</text>
+<text class="hl-v" x="436" y="554">Use a clean, dry, room-temperature 12 mm</text>
+<text class="hl-v" x="436" y="574">head. Wipe dry between cubes; dip in warm water.</text>
+<rect class="hl-card" x="796" y="504" width="358" height="84" rx="4"/>
+<text class="hl-k" x="812" y="530">DEEP CNC RELIEF SPEC</text>
+<text class="hl-v" x="812" y="554">1.8–2.5 mm rotary-CNC channels + 10–15°</text>
+<text class="hl-v" x="812" y="574">bevels drain meltwater fast without blurring.</text>
+<line class="row-line" x1="44" y1="604" x2="1156" y2="604"/>
+<text class="foot-txt" x="44" y="628">Free to cite or embed with credit link · Lead-Free H65 brass (39 ppm Pb) &amp; 304 steel.</text>
+<text class="foot-brand" x="1156" y="628" text-anchor="end">veltandforge.com/tools/ice-cube-size-calculator</text>
+</svg>

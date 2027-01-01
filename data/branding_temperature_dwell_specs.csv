@@ -1,0 +1,12 @@
+id,surface,domain,temp_min_c,temp_max_c,scorch_limit_c,dwell_min_s,dwell_max_s,min_stroke_mm,min_gap_mm,cold_allowed,torch_safe,calculator_url
+veg-tan,"Vegetable-Tanned Leather (Buttero, Pueblo, Hermann Oak)",leather,110,140,165,2,4,0.5,0.8,true,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+horween-cxl,Horween Chromexcel (Waxed Pull-Up Leather),leather,135,165,185,2,3,0.5,0.8,false,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+bridle,English Bridle & Waxed Harness Leather,leather,130,160,180,2,3,0.5,0.8,false,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+cordovan,Shell Cordovan (Dense Horsebutt Shell),leather,120,145,165,2,3,0.5,0.8,true,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+chrome-tan,Chrome-Tan & Pebble-Grain Calfskin,leather,145,175,195,3,4,0.5,0.8,false,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+suede,Suede & Nubuck Leather,leather,125,150,170,2,3,0.55,0.85,false,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+hot-foil,Metallic Hot Foil on Leather (Gold / Silver Foil),leather,95,125,140,1,2,0.5,0.8,false,false,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+hardwood,"Hardwoods — Walnut, Maple, Oak & Cutting Boards",wood,320,380,430,3,5,0.55,0.9,false,true,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+softwood,"Softwoods — Cedar, Pine & Wedding Unity Plaques",wood,260,310,355,2,4,0.55,0.9,false,true,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+burger-steak,"Culinary — Brioche Burger Buns, Steaks & Citrus Peel",food,280,350,400,1,2,0.55,0.9,false,true,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator
+sourdough-bakery,"Bakery — Sourdough Bread, Castella Cake & Brioche Pastry (304 Steel)",food,190,250,285,1,2,0.55,0.9,false,true,https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator

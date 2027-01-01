@@ -1,31 +1,60 @@
 # CNC Brass & 304 Stainless Stamp Engineering Reference & Free Tools
 
-Practical bench specs, stroke tolerances, and free no-signup browser calculators maintained by [Velt & Forge](https://veltandforge.com/) for makers, bartenders, bakers, leatherworkers, and woodworkers preparing custom CNC metal stamps.
+Open bench specs, CSV/JSON tolerance datasets, 1600px watermark-free reference charts (`CC BY 4.0`), and 8 zero-signup browser calculators maintained by [Velt & Forge](https://veltandforge.com/) for bakers, bartenders, leatherworkers, and woodworkers preparing custom CNC metal stamps.
 
-## Free Browser Tools (Zero Signup / No Email Gate)
+Live GitHub Pages portal: [sk8833192-ship-it.github.io/cnc-stamp-design-tools](https://sk8833192-ship-it.github.io/cnc-stamp-design-tools/)
 
-- **[Live 2.5D Custom Stamp Studio](https://veltandforge.com/studio/)** — Drop in any PNG/SVG or type a monogram to preview real impression relief across Clear Ice, Cookie Dough, Veg-Tan Leather, and Hardwood with live `0.35 mm` minimum stroke warnings.
-- **[Minimum Font Size & Stroke Width Checker](https://veltandforge.com/tools/minimum-font-size-and-stroke-width-stamp-checker)** — Verify whether fine lettering or curved logos survive CNC milling without chipping or filling in.
-- **[Printable 1:1 Stamp Size Template Generator](https://veltandforge.com/tools/printable-stamp-size-template-generator)** — Export true-to-scale 1:1 paper cutouts (25 mm to 100 mm circles, squares, rectangles) to lay directly on leather, glassware, boards, or dough before cutting metal.
-- **[Clear Ice Cube & Stamp Size Calculator](https://veltandforge.com/tools/ice-cube-size-calculator)** — Match stamp diameter to cube face clearance so room-temp brass stamps cleanly without chipping cube edges.
-- **[Arbor Press Leather Stamp Calculator](https://veltandforge.com/tools/arbor-press-leather-stamp-calculator)** — Estimate arbor press tonnage for vegetable-tanned leather and avoid rectangular background halo bruising.
-- **[Branding Iron Temperature & Wattage Calculator](https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator)** — Recommended heater wattage and scorch temperature targets by hardwood species (walnut, oak, maple, pine, end-grain boards).
-- **[Wedding Monogram Ice Stamp Builder](https://veltandforge.com/tools/wedding-monogram-generator)** — Build CNC-safe monogram SVGs on heritage frames in under 30 seconds.
-- **[Custom Brand Stamp ROI & Event Calculator](https://veltandforge.com/tools/custom-brand-stamp-roi-and-event-pricing-calculator)** — Compare per-impression costs for cocktail bars, weddings, and hospitality programs.
+## 8 Free Browser Calculators & Live Studio (Zero Signup / No Email Gate)
 
-## Quick CNC Stamp Engineering Reference
+- **[Live 2.5D Custom Stamp Studio](https://veltandforge.com/studio/)**: Drop in any PNG/SVG or type a monogram to preview real impression relief across Clear Ice, Cookie/Sourdough Dough, Veg-Tan Leather, and Hardwood with live `0.35 mm` minimum stroke checks.
+- **[Cookie & Sourdough Stamp Depth Calculator](https://veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator)** *(Embeddable `?embed=1`)*: Match relief depth (`>= 2.8 mm`), `12-15 deg` anti-stick draft bevels, chill timing, and post-bake sourdough crust temperatures (`220-260 C`) for `304` stainless steel and brass stamps.
+- **[Arbor Press Leather Stamp Calculator](https://veltandforge.com/tools/arbor-press-leather-stamp-calculator)** *(Embeddable `?embed=1`)*: Estimate 1-ton vs. 2-ton arbor press tonnage across `3-12 oz` veg-tan leather and prevent rectangular background halo marks.
+- **[Printable 1:1 Stamp Size Template Generator](https://veltandforge.com/tools/printable-stamp-size-template-generator)**: Export true-to-scale 1:1 paper cutouts (`25 mm` to `100 mm` circles, squares, rectangles) to lay straight on leather, glassware, boards, or dough before machining metal.
+- **[Minimum Font Size & Stroke Width Stamp Checker](https://veltandforge.com/tools/minimum-font-size-and-stroke-width-stamp-checker)** *(Embeddable `?embed=1`)*: Check minimum line width, enclosed gap clearance, and cap height across 9 real stamping substrates (ice, hardwood, pine/cork, veg-tan, chrome-tan, kraft cardboard, soap/clay, wax, and bakery dough).
+- **[Branding Iron Temperature & Wattage Calculator](https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator)** *(Embeddable `?embed=1`)*: Target temperatures, dwell seconds, and `110V / 230V-240V` heater wattage across 11 surfaces (walnut, maple, oak, pine, cork, brioche, sourdough, veg-tan, and oil-tanned leather).
+- **[Clear Ice Cube & Cocktail Glass Fit Calculator](https://veltandforge.com/tools/ice-cube-size-calculator)** *(Embeddable `?embed=1`)*: Match stamp diameter to cube face clearance and rocks-glass inner diameter so room-temp metal stamps cleanly without cracking cube edges.
+- **[Wedding Monogram Ice Stamp Builder](https://veltandforge.com/tools/wedding-monogram-generator)**: Generate CNC-safe monogram SVGs on classic frames in under 30 seconds.
+- **[Custom Brand Stamp ROI & Event Calculator](https://veltandforge.com/tools/custom-brand-stamp-roi-and-event-pricing-calculator)**: Compare per-impression costs for cocktail bars, weddings, bakeries, and hospitality programs.
 
-| Application | Recommended Alloy | Min Stroke / Gap | Relief Depth | Practical Workshop Notes |
+## Open Bench Reference Charts (`1600 px`, Watermark-Free, CC BY 4.0)
+
+All charts live in [`charts/`](./charts/) in both `1600 px` PNG and scalable SVG formats. Bloggers and educators can embed or republish them with a credit link back to `veltandforge.com` (ready HTML snippets in [`docs/embed-widgets.md`](./docs/embed-widgets.md)).
+
+| Reference Chart | High-Res Files | Paired Free Calculator |
+| :--- | :--- | :--- |
+| **Cookie, Sourdough & Fondant Stamp Depth** | [PNG](./charts/cookie-sourdough-stamp-depth-chart.png) · [SVG](./charts/cookie-sourdough-stamp-depth-chart.svg) | [Bakery Depth Calculator](https://veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator) |
+| **Arbor Press Tonnage & Leather Weight** | [PNG](./charts/arbor-press-tonnage-leather-chart.png) · [SVG](./charts/arbor-press-tonnage-leather-chart.svg) | [Arbor Press Calculator](https://veltandforge.com/tools/arbor-press-leather-stamp-calculator) |
+| **Branding Iron Temperature & Wattage** | [PNG](./charts/branding-iron-temperature-wattage-chart.png) · [SVG](./charts/branding-iron-temperature-wattage-chart.svg) | [Temp & Wattage Calculator](https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator) |
+| **9-Material Min Font & Stroke Bleed** | [PNG](./charts/minimum-font-stroke-bleed-chart.png) · [SVG](./charts/minimum-font-stroke-bleed-chart.svg) | [Font & Stroke Checker](https://veltandforge.com/tools/minimum-font-size-and-stroke-width-stamp-checker) |
+| **Clear Ice Cube & Rocks Glass Fit** | [PNG](./charts/clear-ice-glass-fit-chart.png) · [SVG](./charts/clear-ice-glass-fit-chart.svg) | [Ice Cube Size Calculator](https://veltandforge.com/tools/ice-cube-size-calculator) |
+
+![Cookie, Sourdough & Fondant Stamp Depth Reference Chart](./charts/cookie-sourdough-stamp-depth-chart.png)
+
+## Machine-Readable Datasets & Deep Guides
+
+- **Datasets (`data/`)**:
+  - [`bakery_cookie_sourdough_specs.csv`](./data/bakery_cookie_sourdough_specs.csv) ([JSON](./data/bakery_cookie_sourdough_specs.json))
+  - [`leather_arbor_press_specs.csv`](./data/leather_arbor_press_specs.csv) ([JSON](./data/leather_arbor_press_specs.json))
+  - [`branding_temperature_dwell_specs.csv`](./data/branding_temperature_dwell_specs.csv) ([JSON](./data/branding_temperature_dwell_specs.json))
+  - [`cnc_min_stroke_tolerances.csv`](./data/cnc_min_stroke_tolerances.csv) ([JSON](./data/cnc_min_stroke_tolerances.json))
+- **Bench Reference Guides (`docs/`)**:
+  - [`docs/bakery-cookie-sourdough-depth.md`](./docs/bakery-cookie-sourdough-depth.md)
+  - [`docs/arbor-press-leather-stamping.md`](./docs/arbor-press-leather-stamping.md)
+  - [`docs/embed-widgets.md`](./docs/embed-widgets.md) (copy-paste `?embed=1` iframe widgets + chart HTML)
+
+## Quick CNC Stamp Engineering Matrix
+
+| Application | Recommended Alloy | Min Stroke (Rec / Floor) | Relief Depth | Practical Workshop Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **Clear Cocktail Ice** | Lead-Free H65 Brass (`39 ppm` verified) or `304` Stainless | `0.40 mm` | `1.8 – 2.5 mm` | Keep brass at room temp (never freeze); temper cube 15–30s; blot dry before refreezing. |
-| **Cookie Dough & Sourdough** | Food-Safe `304` Stainless Steel | `0.45 mm` | `>= 2.8 mm` | Zero baking powder in shortbread dough; chill rolled slab 20 min; 10–15° tapered draft walls prevent sticking. |
-| **Veg-Tan Leather (Arbor Press)** | `12 mm` Solid Lead-Free H65 Brass | `0.35 mm` | `>= 2.8 mm` | Dead-flat back + `10–15°` bevel eliminates rectangular halo marks; cased 4–6 oz veg-tan presses cold cleanly. |
-| **Hardwood & Cutting Boards** | `12 mm` Solid Lead-Free H65 Brass | `0.40 mm` | `>= 2.5 mm` | Open metric/imperial mounts (`M8 / M6 / M5 / 1/4-20 / 3/8-16`) avoid 110V/230V heater lock-in; avoid glue seams. |
+| **Clear Cocktail Ice** | Lead-Free `H65` Brass (`39 ppm` / CTB `<0.03 ug/ml`) or `304` Steel | `0.50 mm` / `0.40 mm` | `>= 2.8 mm` | Keep metal at room temp (never freeze); temper cube `60-90s` until glossy; blot dry before refreezing. |
+| **Cookie Dough & Sourdough** | Food-Safe `304` Stainless Steel | `0.65-0.70 mm` / `0.50 mm` | `>= 2.8 mm` (`12-15 deg` draft) | Shortbread: zero baking powder + 25 min chill. Sourdough: post-bake brand `220-260 C` after brushing off rice flour. |
+| **Veg-Tan Leather (Arbor Press)** | `12 mm` Solid Lead-Free `H65` Brass | `0.45-0.50 mm` / `0.35 mm` | `>= 2.8 mm` (`10-15 deg` bevel) | Dead-flat back eliminates square halo marks; `900-1,650 PSI` across `3-12 oz` cased veg-tan. |
+| **Hardwood & Cutting Boards** | `12 mm` Solid Lead-Free `H65` Brass | `0.55 mm` / `0.45 mm` | `>= 2.8 mm` | Brand bare 220-grit wood at `320-380 C` before oiling; open `M8/M6/M5/1/4-20/3/8-16` mounts fit 110V & 240V heaters worldwide. |
 
 ## Mount Thread Compatibility
 
-Standard CNC stamp heads can be milled with dead-flat backs (for arbor presses / C-clamps) or tapped to match existing handles and heaters worldwide (`M8x1.25`, `M6`, `M5`, `1/4"-20`, `3/8"-16`), allowing multiple logo heads to share one handle or insulated torch rod.
+Standard `12 mm` CNC stamp heads can run dead-flat on the back (for arbor presses, C-clamps, and heat-tape foil machines) or be tapped to match handles and electric heaters worldwide (`M8x1.25`, `M6`, `M5`, `1/4"-20`, `3/8"-16`), letting one handle or curved gas-stove rod drive multiple swap heads.
 
 ---
 
-Maintained by **Velt & Forge Workshop** — [veltandforge.com](https://veltandforge.com/) · [Live 2.5D Studio](https://veltandforge.com/studio/) · [Workshop Policies & Specs](https://veltandforge.com/pages/about)
+Maintained by **Velt & Forge Workshop** · [veltandforge.com](https://veltandforge.com/) · [Live 2.5D Studio](https://veltandforge.com/studio/) · [304 Cookie Stamps](https://veltandforge.com/products/custom-304-stainless-steel-cookie-stamp) · [Bakery Branding Irons](https://veltandforge.com/products/custom-bakery-bread-and-burger-branding-iron) · [Workshop Specs & Policies](https://veltandforge.com/pages/about)

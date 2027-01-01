@@ -1,0 +1,117 @@
+{
+  "source": "https://veltandforge.com/tools/ice-cube-size-calculator",
+  "license": "CC-BY-4.0",
+  "constants": {
+    "diametral_glass_clearance_mm": 8.0,
+    "ice_edge_margin_per_side_mm": 4.0,
+    "min_relief_depth_mm": 2.8,
+    "h65_lead_ppm_mtc": 39,
+    "ctb_leach_ug_per_ml": "<0.03"
+  },
+  "rows": [
+    {
+      "glass_inner_mm": 72,
+      "ice_format": "cube",
+      "max_ice_width_mm": 45.2,
+      "max_ice_length_mm": 45.2,
+      "flat_face_mm": 45.2,
+      "recommended_stamp_mm": 38.1,
+      "stamp_tier_inches": "1.5",
+      "max_artwork_mm": 30.1,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Standard double rocks glass; 4 mm clearance per glass wall + 4 mm frozen ice rim per side"
+    },
+    {
+      "glass_inner_mm": 78,
+      "ice_format": "cube",
+      "max_ice_width_mm": 49.4,
+      "max_ice_length_mm": 49.4,
+      "flat_face_mm": 49.4,
+      "recommended_stamp_mm": 38.1,
+      "stamp_tier_inches": "1.5",
+      "max_artwork_mm": 30.1,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Nominal 2-inch home mold often has ~45 mm flat top due to bevels; 38 mm prevents edge melt"
+    },
+    {
+      "glass_inner_mm": 82,
+      "ice_format": "cube",
+      "max_ice_width_mm": 52.3,
+      "max_ice_length_mm": 52.3,
+      "flat_face_mm": 52.3,
+      "recommended_stamp_mm": 38.1,
+      "stamp_tier_inches": "1.5",
+      "max_artwork_mm": 30.1,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "52.3 mm cube needs 58.8 mm flat face to clear 50.8 mm die with full 4 mm ice border"
+    },
+    {
+      "glass_inner_mm": 92,
+      "ice_format": "cube",
+      "max_ice_width_mm": 59.3,
+      "max_ice_length_mm": 59.3,
+      "flat_face_mm": 59.3,
+      "recommended_stamp_mm": 50.8,
+      "stamp_tier_inches": "2.0",
+      "max_artwork_mm": 42.8,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Wide old-fashioned / crystal rocks glass; fits 2.0-inch (50.8 mm) stamp cleanly"
+    },
+    {
+      "glass_inner_mm": 100,
+      "ice_format": "cube",
+      "max_ice_width_mm": 65.0,
+      "max_ice_length_mm": 65.0,
+      "flat_face_mm": 65.0,
+      "recommended_stamp_mm": 50.8,
+      "stamp_tier_inches": "2.0",
+      "max_artwork_mm": 42.8,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Large tasting glass or lowball; room-temp metal only, never freeze or heat with torch"
+    },
+    {
+      "glass_inner_mm": 110,
+      "ice_format": "cube",
+      "max_ice_width_mm": 72.1,
+      "max_ice_length_mm": 72.1,
+      "flat_face_mm": 72.1,
+      "recommended_stamp_mm": 63.5,
+      "stamp_tier_inches": "2.5",
+      "max_artwork_mm": 55.5,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Oversized showcase block or punch bowl ice; 2.5-inch (63.5 mm) crest stamp"
+    },
+    {
+      "glass_inner_mm": 68,
+      "ice_format": "block",
+      "max_ice_width_mm": 33.2,
+      "max_ice_length_mm": 49.8,
+      "flat_face_mm": 33.2,
+      "recommended_stamp_mm": 25.0,
+      "stamp_tier_inches": "1.5 (custom cut)",
+      "max_artwork_mm": 19.0,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Highball spear top cross-section (1:1.5 aspect); exact 15-38 mm cut included inside 1.5-inch tier"
+    },
+    {
+      "glass_inner_mm": 82,
+      "ice_format": "sphere",
+      "max_ice_width_mm": 74.0,
+      "max_ice_length_mm": 74.0,
+      "flat_face_mm": 46.5,
+      "recommended_stamp_mm": 38.1,
+      "stamp_tier_inches": "1.5",
+      "max_artwork_mm": 30.1,
+      "alloy_dwell_brass_sec": "2-3",
+      "alloy_dwell_304_sec": "4-5",
+      "notes": "Requires shaved flat face >= 46.1 mm before stamping; curved sphere tops slip and blur"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "source": "https://veltandforge.com/guides/custom-chocolate-and-fondant-logo-stamps-for-patisseries-and-hotels",
+  "paired_calculator": "https://veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator",
+  "license": "CC-BY-4.0",
+  "rows": [
+    {
+      "application": "Dark Couverture Bonbon & Macaron Seal (55-70%)",
+      "sweet_spot_mm": "20-25",
+      "polarity": "Sunk Cameo (intaglio -> proud chocolate mark)",
+      "working_temp_c": "31-32",
+      "working_temp_f": "88-90",
+      "press_sec": "3-5",
+      "min_stroke_mm": 0.5,
+      "recommended_alloy": "12 mm Lead-Free H65 Brass or 304 Stainless",
+      "bench_tip": "Dry-chill 12 mm metal 15-20 min; blot condensation bone-dry before pressing; 15-25 coins per chill"
+    },
+    {
+      "application": "Milk Chocolate Medallions",
+      "sweet_spot_mm": "25-38",
+      "polarity": "Sunk Cameo (raised 3D letters)",
+      "working_temp_c": "29-30",
+      "working_temp_f": "84-86",
+      "press_sec": "4-5",
+      "min_stroke_mm": 0.5,
+      "recommended_alloy": "12 mm Lead-Free H65 Brass or 304 Stainless",
+      "bench_tip": "Pipe onto acetate guitar sheets; press strictly vertical with zero twist"
+    },
+    {
+      "application": "White Chocolate Medallions",
+      "sweet_spot_mm": "25-38",
+      "polarity": "Sunk Cameo (raised 3D letters)",
+      "working_temp_c": "27-28",
+      "working_temp_f": "81-83",
+      "press_sec": "4-5",
+      "min_stroke_mm": 0.55,
+      "recommended_alloy": "12 mm 304 Stainless or Lead-Free H65 Brass",
+      "bench_tip": "Softer cocoa-butter set; if a coin grabs on humid days, chill sheet + die 3 min in freezer to pop free"
+    },
+    {
+      "application": "Rolled Fondant / Sugar Paste Cake Plaques",
+      "sweet_spot_mm": "38-50",
+      "polarity": "Raised Deboss (sunk paint channels) or Cameo",
+      "working_temp_c": "18-22",
+      "working_temp_f": "64-72",
+      "press_sec": "1-2",
+      "min_stroke_mm": 0.55,
+      "recommended_alloy": "12 mm 304 Stainless or Lead-Free H65 Brass",
+      "bench_tip": "Roll 3-5 mm thick, dust lightly with cornstarch, press 1.2-1.6 mm deep so grooves hold edible gold luster dust"
+    },
+    {
+      "application": "Marzipan & Modeling Chocolate Toppers",
+      "sweet_spot_mm": "30-50",
+      "polarity": "Deboss or Cameo",
+      "working_temp_c": "18-21",
+      "working_temp_f": "64-70",
+      "press_sec": "1.5",
+      "min_stroke_mm": 0.5,
+      "recommended_alloy": "12 mm 304 Stainless or Lead-Free H65 Brass",
+      "bench_tip": "Light icing-sugar or cornstarch tap stops almond oil sticking inside closed letter counters"
+    },
+    {
+      "application": "Hotel Afternoon Tea Butter Pats & Ganache",
+      "sweet_spot_mm": "25-38",
+      "polarity": "Sunk Cameo or Raised Deboss",
+      "working_temp_c": "8-10",
+      "working_temp_f": "46-50",
+      "press_sec": "2-3",
+      "min_stroke_mm": 0.55,
+      "recommended_alloy": "12 mm All-304 Stainless Steel",
+      "bench_tip": "Commercial dish-pit and blast-chiller safe; unscrew walnut handle or run solid 304 handle"
+    },
+    {
+      "application": "Chocolate Transfer Slabs & Banquet Plaques",
+      "sweet_spot_mm": "80x80",
+      "polarity": "Sunk Cameo or Geometric Relief",
+      "working_temp_c": "29-32",
+      "working_temp_f": "84-90",
+      "press_sec": "4-6",
+      "min_stroke_mm": 0.55,
+      "recommended_alloy": "12 mm Dead-Flat Billet (H65 Brass or 304 Steel)",
+      "bench_tip": "Zero flex across full slab width; keep strictly dedicated to food contact"
+    }
+  ]
+}

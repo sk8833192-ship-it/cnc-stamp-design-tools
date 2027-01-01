@@ -1,0 +1,9 @@
+glass_inner_mm,ice_format,max_ice_width_mm,max_ice_length_mm,flat_face_mm,recommended_stamp_mm,stamp_tier_inches,max_artwork_mm,alloy_dwell_brass_sec,alloy_dwell_304_sec,notes
+72,cube,45.2,45.2,45.2,38.1,1.5,30.1,2-3,4-5,Standard double rocks glass; 4 mm clearance per glass wall + 4 mm frozen ice rim per side
+78,cube,49.4,49.4,49.4,38.1,1.5,30.1,2-3,4-5,Nominal 2-inch home mold often has ~45 mm flat top due to bevels; 38 mm prevents edge melt
+82,cube,52.3,52.3,52.3,38.1,1.5,30.1,2-3,4-5,52.3 mm cube needs 58.8 mm flat face to clear 50.8 mm die with full 4 mm ice border
+92,cube,59.3,59.3,59.3,50.8,2.0,42.8,2-3,4-5,Wide old-fashioned / crystal rocks glass; fits 2.0-inch (50.8 mm) stamp cleanly
+100,cube,65.0,65.0,65.0,50.8,2.0,42.8,2-3,4-5,"Large tasting glass or lowball; room-temp metal only, never freeze or heat with torch"
+110,cube,72.1,72.1,72.1,63.5,2.5,55.5,2-3,4-5,Oversized showcase block or punch bowl ice; 2.5-inch (63.5 mm) crest stamp
+68,block,33.2,49.8,33.2,25.0,1.5 (custom cut),19.0,2-3,4-5,Highball spear top cross-section (1:1.5 aspect); exact 15-38 mm cut included inside 1.5-inch tier
+82,sphere,74.0,74.0,46.5,38.1,1.5,30.1,2-3,4-5,Requires shaved flat face >= 46.1 mm before stamping; curved sphere tops slip and blur

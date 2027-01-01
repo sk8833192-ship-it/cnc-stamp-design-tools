@@ -1,0 +1,6 @@
+application_id,substrate_label,substrate_w_mm,substrate_h_mm,substrate_shape,min_stroke_mm,min_gap_mm,min_letter_mm,safe_inset_mm,typical_die_mm
+ice,Nominal 2-inch Clear Ice Cube (~45 mm flat top),50.8,50.8,rect,0.5,0.8,2.0,4.0,38.1 or 50.8
+leather,Bifold Wallet Card Slot (ISO ID-1 85.6 x 53.98 mm),85.6,53.98,rect,0.5,0.8,1.5,3.0,25.4 to 38.1
+hat-patch,Richardson 112 Front Patch Window (3 x 2 in),76.2,50.8,rect,0.5,0.8,1.5,3.0,50.8 or 57x50
+wood-food,4-inch Brioche Bun Crown / Cutting Board Corner,101.6,101.6,round,0.55,0.9,2.2,3.5,38.1 to 63.5
+bakery,Sourdough Boule Top / 4-inch Cookie Crown,101.6,101.6,round,0.55,0.9,2.2,3.5,50.8 or 63.5

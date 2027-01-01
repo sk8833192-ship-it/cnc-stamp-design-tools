@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CNC Brass &amp; 304 Steel Stamp Engineering Reference &amp; Free Calculators — Velt &amp; Forge Open Data</title>
-  <meta name="description" content="Open CNC metal stamp tolerance tables, 1600px CC-BY-4.0 reference charts, and 8 free no-signup browser calculators for cookie dough, sourdough, leather arbor press, hardwood branding, and clear cocktail ice.">
+  <meta name="description" content="Open CNC metal stamp tolerance tables, 14 CSV/JSON datasets, 1600px CC-BY-4.0 reference charts, Python sizing CLI, and 8 free no-signup browser calculators for cookie dough, sourdough, chocolate, leather arbor press, hardwood branding, and clear cocktail ice.">
   <style>
     :root { --bg:#faf8f5; --ink:#1d1b18; --muted:#5c554d; --card:#ffffff; --line:#e4ddd3; --accent:#8b5a2b; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
-    main { max-width: 1020px; margin: 0 auto; padding: 36px 20px 64px; }
+    main { max-width: 1040px; margin: 0 auto; padding: 36px 20px 64px; }
     header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 28px; }
     h1 { font-size: clamp(1.6rem, 3.2vw, 2.35rem); line-height: 1.2; margin: 0 0 10px; }
     h2 { font-size: 1.35rem; margin: 36px 0 12px; }
@@ -17,16 +17,16 @@
     .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--accent); color: var(--accent); background: #fff; }
     .btn.primary { background: var(--accent); color: #fff; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
-    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card h3 { margin: 0 0 6px; font-size: 1.03rem; }
     .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
     .card a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .chart-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 18px; }
     .chart-card img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); display: block; }
     .chart-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.9rem; color: var(--muted); }
     pre { background: #1e1c1a; color: #f4efe8; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem; }
-    iframe { width: 100%; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    iframe { width: 100%; border: 1px solid var(--line); border-radius: 10px; background: #fff; margin-bottom: 20px; }
     footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
     footer a { color: var(--accent); }
   </style>
@@ -35,15 +35,16 @@
   <main>
     <header>
       <h1>CNC Brass &amp; 304 Stainless Stamp Engineering Reference</h1>
-      <p class="lead">Open workshop specs, CSV/JSON tolerance datasets, 1600px watermark-free charts (CC BY 4.0), and 8 zero-signup browser calculators maintained by <a href="https://veltandforge.com/">Velt &amp; Forge</a>.</p>
+      <p class="lead">Open workshop specs, 14 CSV/JSON tolerance datasets, 1600px watermark-free charts (CC BY 4.0), a zero-dependency Python sizing CLI, and 8 zero-signup browser calculators maintained by <a href="https://veltandforge.com/">Velt &amp; Forge</a>.</p>
       <div class="cta-row">
         <a class="btn primary" href="https://veltandforge.com/studio/">Open Free 2.5D Stamp Studio</a>
         <a class="btn" href="https://veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator">Bakery Depth Calculator</a>
-        <a class="btn" href="https://github.com/sk8833192-ship-it/cnc-stamp-design-tools">View CSV/JSON Repo on GitHub</a>
+        <a class="btn" href="https://veltandforge.com/tools/printable-stamp-size-template-generator">1:1 Printable Templates</a>
+        <a class="btn" href="https://github.com/sk8833192-ship-it/cnc-stamp-design-tools">View Datasets &amp; CLI on GitHub</a>
       </div>
     </header>
 
-    <h2>8 Free No-Signup Browser Tools</h2>
+    <h2>All 8 Free No-Signup Browser Tools</h2>
     <div class="grid">
       <div class="card">
         <h3>Cookie &amp; Sourdough Depth Calculator</h3>
@@ -57,7 +58,7 @@
       </div>
       <div class="card">
         <h3>Printable 1:1 Size Template Generator</h3>
-        <p>Print true-to-scale 25-100 mm paper cutouts to lay straight onto leather, dough, boards, or rocks glasses.</p>
+        <p>Print true-to-scale 25-100 mm millimeter SVGs with 1-inch square, 50 mm ruler, and ISO bank-card scale checks.</p>
         <a href="https://veltandforge.com/tools/printable-stamp-size-template-generator">Launch generator &rarr;</a>
       </div>
       <div class="card">
@@ -75,13 +76,24 @@
         <p>Size brass or 304 steel stamps to 2-inch cubes and rocks-glass inner diameters without chipping cube edges.</p>
         <a href="https://veltandforge.com/tools/ice-cube-size-calculator">Launch calculator &rarr;</a>
       </div>
+      <div class="card">
+        <h3>Wedding Monogram Ice Builder</h3>
+        <p>Build CNC-safe monogram SVGs on classic crests and laurel frames in under 30 seconds with no login wall.</p>
+        <a href="https://veltandforge.com/tools/wedding-monogram-generator">Launch builder &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Brand Stamp ROI &amp; Event Pricing</h3>
+        <p>Compare per-impression hardware costs against outsourced custom ice or disposable packaging stickers.</p>
+        <a href="https://veltandforge.com/tools/custom-brand-stamp-roi-and-event-pricing-calculator">Launch calculator &rarr;</a>
+      </div>
     </div>
 
-    <h2>Live Embed Demo (`?embed=1`)</h2>
-    <p class="lead">Any baking, woodworking, or leathercraft blog can embed our calculators with one responsive iframe line (full snippets in <a href="https://github.com/sk8833192-ship-it/cnc-stamp-design-tools/blob/main/docs/embed-widgets.md">docs/embed-widgets.md</a>):</p>
+    <h2>Live Embed Demos (<code>?embed=1</code>)</h2>
+    <p class="lead">Any baking, woodworking, bar, or leathercraft guide can embed our calculators with one responsive iframe line (full snippets in <a href="https://github.com/sk8833192-ship-it/cnc-stamp-design-tools/blob/main/docs/embed-widgets.md">docs/embed-widgets.md</a>):</p>
     <iframe src="https://veltandforge.com/tools/cookie-and-sourdough-stamp-depth-calculator?embed=1" height="760" loading="lazy" title="Cookie &amp; Sourdough Stamp Depth and Anti-Stick Calculator"></iframe>
+    <iframe src="https://veltandforge.com/tools/arbor-press-leather-stamp-calculator?embed=1" height="760" loading="lazy" title="Arbor Press Leather Stamp Tonnage Calculator"></iframe>
 
-    <h2>1600px Watermark-Free Charts (CC BY 4.0)</h2>
+    <h2>All 5 Open Reference Charts (1600 px, CC BY 4.0)</h2>
     <div class="chart-card">
       <img src="./charts/cookie-sourdough-stamp-depth-chart.png" alt="Cookie, Sourdough and Fondant Stamp Depth Reference Chart" loading="lazy">
       <div class="chart-meta">
@@ -97,17 +109,32 @@
       </div>
     </div>
     <div class="chart-card">
+      <img src="./charts/branding-iron-temperature-wattage-chart.png" alt="Branding Iron Temperature, Wattage and Dwell Reference Chart" loading="lazy">
+      <div class="chart-meta">
+        <span>Branding Iron Temperature, Wattage &amp; Dwell Chart (1600 px)</span>
+        <a href="https://veltandforge.com/tools/branding-iron-temperature-and-wattage-calculator">Open Paired Calculator</a>
+      </div>
+    </div>
+    <div class="chart-card">
       <img src="./charts/minimum-font-stroke-bleed-chart.png" alt="Minimum Font Size and Stroke Width Bleed Reference Chart" loading="lazy">
       <div class="chart-meta">
         <span>9-Material Minimum Font &amp; Stroke Bleed Chart (1600 px)</span>
         <a href="https://veltandforge.com/tools/minimum-font-size-and-stroke-width-stamp-checker">Open Paired Checker</a>
       </div>
     </div>
+    <div class="chart-card">
+      <img src="./charts/clear-ice-glass-fit-chart.png" alt="Clear Ice Cube and Rocks Glass Fit Reference Chart" loading="lazy">
+      <div class="chart-meta">
+        <span>Clear Ice Cube &amp; Rocks Glass Fit Chart (1600 px)</span>
+        <a href="https://veltandforge.com/tools/ice-cube-size-calculator">Open Paired Calculator</a>
+      </div>
+    </div>
 
     <footer>
-      Open data &amp; charts licensed CC BY 4.0 by <a href="https://veltandforge.com/">Velt &amp; Forge</a> ·
+      Open data, Python CLI &amp; charts licensed CC BY 4.0 by <a href="https://veltandforge.com/">Velt &amp; Forge</a> ·
       <a href="https://veltandforge.com/products/custom-304-stainless-steel-cookie-stamp">304 Steel Cookie Stamps</a> ·
       <a href="https://veltandforge.com/products/custom-bakery-bread-and-burger-branding-iron">Bakery Branding Irons</a> ·
+      <a href="https://veltandforge.com/guides/custom-chocolate-and-fondant-logo-stamps-for-patisseries-and-hotels">Chocolate &amp; Fondant Guide</a> ·
       <a href="https://veltandforge.com/products/custom-deep-engraved-leather-stamp">Leather Stamps</a>
     </footer>
   </main>

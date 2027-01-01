@@ -1,0 +1,85 @@
+{
+  "source": "https://veltandforge.com/tools/printable-stamp-size-template-generator",
+  "license": "CC-BY-4.0",
+  "papers": {
+    "letter": {
+      "width_mm": 215.9,
+      "height_mm": 279.4
+    },
+    "a4": {
+      "width_mm": 210.0,
+      "height_mm": 297.0
+    }
+  },
+  "calibration_checks": {
+    "square_mm": 25.4,
+    "ruler_mm": 50.0,
+    "ruler_in_mm": 50.8,
+    "iso_id1_card_mm": [
+      85.6,
+      53.98
+    ]
+  },
+  "rows": [
+    {
+      "application_id": "ice",
+      "substrate_label": "Nominal 2-inch Clear Ice Cube (~45 mm flat top)",
+      "substrate_w_mm": 50.8,
+      "substrate_h_mm": 50.8,
+      "substrate_shape": "rect",
+      "min_stroke_mm": 0.5,
+      "min_gap_mm": 0.8,
+      "min_letter_mm": 2.0,
+      "safe_inset_mm": 4.0,
+      "typical_die_mm": "38.1 or 50.8"
+    },
+    {
+      "application_id": "leather",
+      "substrate_label": "Bifold Wallet Card Slot (ISO ID-1 85.6 x 53.98 mm)",
+      "substrate_w_mm": 85.6,
+      "substrate_h_mm": 53.98,
+      "substrate_shape": "rect",
+      "min_stroke_mm": 0.5,
+      "min_gap_mm": 0.8,
+      "min_letter_mm": 1.5,
+      "safe_inset_mm": 3.0,
+      "typical_die_mm": "25.4 to 38.1"
+    },
+    {
+      "application_id": "hat-patch",
+      "substrate_label": "Richardson 112 Front Patch Window (3 x 2 in)",
+      "substrate_w_mm": 76.2,
+      "substrate_h_mm": 50.8,
+      "substrate_shape": "rect",
+      "min_stroke_mm": 0.5,
+      "min_gap_mm": 0.8,
+      "min_letter_mm": 1.5,
+      "safe_inset_mm": 3.0,
+      "typical_die_mm": "50.8 or 57x50"
+    },
+    {
+      "application_id": "wood-food",
+      "substrate_label": "4-inch Brioche Bun Crown / Cutting Board Corner",
+      "substrate_w_mm": 101.6,
+      "substrate_h_mm": 101.6,
+      "substrate_shape": "round",
+      "min_stroke_mm": 0.55,
+      "min_gap_mm": 0.9,
+      "min_letter_mm": 2.2,
+      "safe_inset_mm": 3.5,
+      "typical_die_mm": "38.1 to 63.5"
+    },
+    {
+      "application_id": "bakery",
+      "substrate_label": "Sourdough Boule Top / 4-inch Cookie Crown",
+      "substrate_w_mm": 101.6,
+      "substrate_h_mm": 101.6,
+      "substrate_shape": "round",
+      "min_stroke_mm": 0.55,
+      "min_gap_mm": 0.9,
+      "min_letter_mm": 2.2,
+      "safe_inset_mm": 3.5,
+      "typical_die_mm": "50.8 or 63.5"
+    }
+  ]
+}
